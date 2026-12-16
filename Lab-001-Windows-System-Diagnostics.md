@@ -35,3 +35,10 @@ Successfully retrieved and documented the computer's operating system and hardwa
 
 ## Conclusion
 System Information provides a centralized view of Windows hardware and software configuration. This information can assist IT support technicians with troubleshooting, inventory management, and system compatibility assessments.
+
+## Screenshot Evidence
+
+![Windows System Information](Lab-001-System-Information.png)
+
+The screenshot above documents the system specifications
+collected during this lab.
