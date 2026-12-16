@@ -38,6 +38,6 @@ System Information provides a centralized view of Windows hardware and software 
 
 ## Screenshot Evidence
 
-![Windows System Information](Lab-001-System-Information.png)
+![Windows System Information](Lab-001-System-Information.png.png)
 
 The screenshot above documents the system specifications collected during this lab.
